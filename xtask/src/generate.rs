@@ -2103,7 +2103,7 @@ arborium-highlight = {{ version = "{version}", path = "../arborium-highlight", f
             .unwrap_or(crate_path);
         content.push_str(&format!(
             "{} = {{ version = \"{}\", path = \"../../{}\", optional = true }}\n",
-            name, version, rel_path
+            name, version, rel_path.as_str().replace('\\', "/")
         ));
     }
 
