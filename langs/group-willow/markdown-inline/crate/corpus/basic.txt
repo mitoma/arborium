@@ -1,0 +1,5 @@
+=== Basic inline constructs
+--- input
+*emphasis* and **strong emphasis** with `code` and [a link](https://example.com).
+--- contains
+emphasis strong_emphasis code_span inline_link

@@ -1,0 +1,18 @@
+[package]
+name = "arborium-cedarschema-plugin"
+version = "0.1.0"
+edition = "2024"
+description = "cedarschema grammar plugin for arborium"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/bearcove/arborium"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+arborium-plugin-runtime = { path = "../../../../crates/arborium-plugin-runtime" }
+arborium-wire = { path = "../../../../crates/arborium-wire" }
+"arborium-cedarschema" = { path = "../crate" }
+arborium-sysroot = { path = "../../../../crates/arborium-sysroot" }
+wasm-bindgen = "=0.2.114"
+serde-wasm-bindgen = "0.6"

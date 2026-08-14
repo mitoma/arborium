@@ -1,0 +1,65 @@
+# @arborium/elm
+
+[![Part of Arborium](https://img.shields.io/badge/🌳_Arborium-grammar_collection-228B22)](https://github.com/bearcove/arborium)
+[![npm](https://img.shields.io/npm/v/@arborium/elm)](https://www.npmjs.com/package/@arborium/elm)
+[![license](https://img.shields.io/npm/l/@arborium/elm)](https://github.com/bearcove/arborium)
+
+Syntax highlighting for [Elm](https://en.wikipedia.org/wiki/Elm_(programming_language)), powered by WebAssembly and [tree-sitter](https://tree-sitter.github.io/).
+
+> Purely functional language for reliable web apps; see the official <a href="https://guide.elm-lang.org/">guide</a>.
+
+
+| | |
+|---|---|
+| **Inventor** | Evan Czaplicki |
+| **Year** | 2012 |
+
+## Installation
+
+```bash
+npm install @arborium/elm
+```
+
+## Usage
+
+```javascript
+import { createHighlighter } from '@arborium/arborium';
+import * as grammar from '@arborium/elm';
+
+const highlighter = await createHighlighter();
+await highlighter.loadGrammar(grammar);
+
+const html = highlighter.highlight(code, 'elm');
+```
+
+## What's included
+
+This package contains:
+
+- `grammar.js` - ES module that loads the WebAssembly grammar
+- `grammar.d.ts` - TypeScript type definitions
+- `grammar_bg.wasm` - The tree-sitter grammar compiled to WebAssembly
+
+## About Arborium
+
+This package is part of [**Arborium**](https://github.com/bearcove/arborium), a collection of tree-sitter grammars for syntax highlighting, maintained by [Amos Wenger](https://fasterthanli.me).
+
+Arborium provides:
+- **98+ language grammars** compiled to WebAssembly
+- **Browser and Node.js support** via ES modules
+- **TypeScript definitions** for all packages
+- **Consistent API** across all grammars
+
+## Related packages
+
+- [`@arborium/arborium`](https://www.npmjs.com/package/@arborium/arborium) - Core highlighter library
+- [All @arborium packages](https://www.npmjs.com/org/arborium)
+
+## License
+
+MIT OR Apache-2.0
+
+## Links
+
+- [GitHub](https://github.com/bearcove/arborium)
+- [Issues](https://github.com/bearcove/arborium/issues)
