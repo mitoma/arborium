@@ -1,0 +1,23 @@
+repo: https://github.com/tree-sitter-grammars/tree-sitter-markdown
+commit: 2dfd57f547f06ca5631a80f601e129d73fc8e9f0
+license: MIT
+
+grammars:
+  - id: markdown_inline
+    name: Markdown Inline
+    tag: markup
+    tier: 2
+    has_scanner: true
+    icon: simple-icons:markdown
+
+    inventor: John Gruber and Aaron Swartz
+    year: 2004
+    description: "Inline Markdown grammar for parsing emphasis, links, code spans, and other inline constructs."
+    link: https://github.com/tree-sitter-grammars/tree-sitter-markdown
+    trivia: "The inline parser is used separately from the block parser with included ranges for inline content."
+
+    samples:
+      - path: samples/example.md
+        description: Markdown inline constructs including emphasis, links, code spans, and autolinks.
+        link: https://spec.commonmark.org/0.30/#inlines
+        license: MIT
